@@ -52,3 +52,7 @@ uv run uvicorn backend.app.main:app --reload
 - `OA_SECRET_KEY`：JWT 密钥（生产环境务必修改）
 - `OA_DB_URL`：数据库地址（默认 `sqlite:///./oa.db`）
 - `OA_CORS_ORIGINS`：CORS 白名单（逗号分隔）
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
